@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>IT Helpdesk - Admin Dashboard</title>
+
+    <!-- Connect the CSS file -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body class="admin-page">
+
+    <!-- Main dashboard container -->
+    <div class="dashboard-container">
+
+        <!-- Dashboard heading -->
+        <header class="dashboard-header">
+
+            <div>
+                <h1>Admin Dashboard</h1>
+                <p>Manage helpdesk tickets and technicians</p>
+            </div>
+
+            <!-- Logout button -->
+            <button onclick="logout()">Logout</button>
+
+        </header>
+
+        <!-- Dashboard welcome message -->
+        <section class="welcome-section">
+
+            <h2>Welcome, Administrator!</h2>
+
+            <p>
+                Here you can manage tickets, assign technicians
+                and monitor helpdesk activity.
+            </p>
+
+        </section>
+
+        <!-- Ticket summary cards -->
+        <section class="summary-cards">
+
+            <div class="summary-card">
+                <h3>Total Tickets</h3>
+                <p id="totalTickets">0</p>
+            </div>
+
+            <div class="summary-card">
+                <h3>Open Tickets</h3>
+                <p id="openTickets">0</p>
+            </div>
+
+            <div class="summary-card">
+                <h3>In Progress</h3>
+                <p id="inProgressTickets">0</p>
+            </div>
+
+            <div class="summary-card">
+                <h3>Resolved Tickets</h3>
+                <p id="resolvedTickets">0</p>
+            </div>
+
+        </section>
+
+        <!-- All tickets section -->
+                <!-- ADMIN REPORTS SECTION -->
+        <section class="tickets-section">
+
+            <h2>Helpdesk Reports</h2>
+
+            <p>View reports about tickets and technician performance.</p>
+
+            <!-- Open tickets per technician -->
+            <div class="report">
+                <h3>Open Tickets per Technician</h3>
+                <div id="technicianReport">
+                    Reports will appear here.
+                </div>
+            </div>
+
+            <!-- Average resolution time -->
+            <div class="report">
+                <h3>Average Resolution Time</h3>
+                <div id="resolutionReport">
+                    Reports will appear here.
+                </div>
+            </div>
+
+            <!-- Tickets by category -->
+            <div class="report">
+                <h3>Tickets by Category</h3>
+                <div id="categoryReport">
+                    Reports will appear here.
+                </div>
+            </div>
+
+        </section>
+
+        <section class="tickets-section">
+
+            <h2>All Helpdesk Tickets</h2>
+
+            <p>View and manage tickets submitted by employees.</p>
+
+            <div id="ticketsContainer">
+
+                <!-- Tickets will be displayed here using JavaScript -->
+
+            </div>
+
+        </section>
+
+    </div>
+
+    <!-- Connect JavaScript files -->
+    <script src="js/logout.js"></script>
+    <script src="js/admin.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT Helpdesk - Employee Dashboard</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+    <script src="/js/ticket.js" defer></script>
+    <script src="/js/logout.js" defer></script>
+</head>
+<body class="dashboard-page">
+    <!--Dashboard heading-->
+    <header>
+        <h1>IT Helpdesk System</h1>
+        <p>Employee Dashboard</p>
+    </header>
+
+    <!--Main dashboard content-->
+    <main>
+
+        <!--Welcome message-->
+        <section>
+            <h2 id="welcomeMessage">Welcome!</h2>
+            <p>Manage your IT support requests here.</p>
+        </section>
+
+        <!-- Create ticket section -->
+        
+<section>
+    <h2>Create a New Ticket</h2>
+
+    <p>Report an IT problem and our technicians will assist you.</p>
+
+    <form id="ticketForm">
+
+        <!-- Ticket title -->
+        <label for="title">Ticket Title</label>
+        <input type="text" id="title"
+            placeholder="E.g. Computer not switching on" required>
+
+        <!-- Problem description -->
+        <label for="description">Description</label>
+        <textarea id="description"
+            placeholder="Explain the problem you are experiencing"
+            required></textarea>
+
+        <!-- Problem category -->
+        <label for="category">Category</label>
+        <select id="category" required>
+            <option value="">Select a category</option>
+            <option value="Hardware">Hardware</option>
+            <option value="Software">Software</option>
+            <option value="Network">Network</option>
+            <option value="Other">Other</option>
+        </select>
+
+        <!-- Problem priority -->
+        <label for="priority">Priority</label>
+        <select id="priority" required>
+            <option value="">Select priority</option>
+            <option value="High">High</option>
+            <option value="Medium">Medium</option>
+            <option value="Low">Low</option>
+        </select>
+
+        <!-- Submit ticket -->
+        <button type="submit">Submit Ticket</button>
+
+    </form>
+</section>
+
+
+        <!-- View tickets section -->
+        <section>
+            <h2>My Tickets</h2>
+            <p>Here you can view all your submitted support tickets.</p>
+
+            <!--Tickets will be displayed inside this table-->
+            <div class="table-container">
+                <table id="ticketsTable">
+                    <thead>
+                        <tr>
+                            <th>Ticket ID</th>
+                            <th>Title</th>
+                            <th>Category</th>
+                            <th>Priority</th>
+                            <th>Status</th>
+                            <th>Date submitted</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="ticketsList">
+                        <!--JS will add the tickets here-->
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- EMPLOYEE TICKET COMMENTS SECTION -->
+<section>
+
+    <h2>Ticket Comments</h2>
+
+    <p>Select one of your tickets to view or add comments.</p>
+
+    <!-- Select a ticket -->
+    <select id="commentTicketSelect">
+        <option value="">Select a ticket</option>
+    </select>
+
+    <!-- Display existing comments -->
+    <div id="commentsList">
+        <p>No ticket selected.</p>
+    </div>
+
+    <!-- Write a comment -->
+    <textarea
+        id="newComment"
+        placeholder="Write your comment here..."
+        rows="4">
+    </textarea>
+
+    <!-- Submit comment -->
+    <button type="button" onclick="addComment()">
+        Add Comment
+    </button>
+
+</section>
+
+        <!-- Logout button -->
+       <button type="button" id="logoutButton" onclick="logout()">
+    Logout
+</button>
+    </main>
+</body>
+</html>
